@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biblical Map Game - Old Testament Cities</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Biblical Map Game</h1>
+            <p class="subtitle">Old Testament Cities</p>
+        </header>
+        
+        <div class="game-info">
+            <div class="score">
+                <span>Score: <strong id="score">0</strong> / 5</span>
+            </div>
+            <div class="progress">
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="game-container">
+            <div class="cities-panel">
+                <h2>Locate these cities:</h2>
+                <ul id="citiesList" class="cities-list">
+                    <!-- Cities will be populated by JavaScript -->
+                </ul>
+            </div>
+
+            <div class="map-container">
+                <div id="map"></div>
+                <div class="instructions">
+                    <p>Click on the map to place each city. You'll see how close you are!</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="message" id="message"></div>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="game.js"></script>
+</body>
+</html>
+
